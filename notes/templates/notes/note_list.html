@@ -1,0 +1,19 @@
+{% extends 'notes/base.html' %}
+{% block content %}
+<h2>My Sticky Notes</h2>
+<a href="{% url 'note_create' %}">+ Create New Note</a>
+<hr>
+<div>
+    {% for note in notes %}
+        <div class="note-card" style="background-color: {{ note.color }};">
+            <h3>{{ note.title }}</h3>
+            <p>{{ note.content }}</p>
+            <small>Created: {{ note.created_at|date:"M d" }}</small><br>
+            <a href="{% url 'note_edit' note.id %}">Edit</a> | 
+            <a href="{% url 'note_delete' note.id %}">Delete</a>
+        </div>
+    {% empty %}
+        <p>No notes found. Create one!</p>
+    {% endfor %}
+</div>
+{% endblock %}

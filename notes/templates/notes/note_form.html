@@ -1,0 +1,10 @@
+{% extends 'notes/base.html' %}
+{% block content %}
+<h2>{% if form.instance.id %}Edit Note{% else %}Create New Note{% endif %}</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save Sticky Note</button>
+    <a href="{% url 'note_list' %}">Cancel</a>
+</form>
+{% endblock %}

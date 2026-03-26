@@ -1,0 +1,10 @@
+{% extends 'notes/base.html' %}
+{% block content %}
+<h2>Delete Note?</h2>
+<p>Kya aap waqai "{{ note.title }}" ko delete karna chahte hain?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" style="background-color: red; color: white;">Yes, Delete</button>
+    <a href="{% url 'note_list' %}">No, Keep it</a>
+</form>
+{% endblock %}
