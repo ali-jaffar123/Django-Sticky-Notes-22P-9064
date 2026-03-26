@@ -2,22 +2,22 @@
 
 **By: Ali Jaffar (Roll No: 22P-9064)**
 
-## 🌟 Project Overview
+## Project Overview
 This is a fully functional, personalized Sticky Notes web application built using Django. It allows users to register, log in, and securely manage their private collection of notes. Users can create, edit, delete, and view their notes. The app features a UI that resembles real sticky notes, with customized background colors dynamically loaded from the database.
 
-## ✨ Features Implemented
+## Features Implemented
 - **User Authentication:** Registration, Login, and secure Logout functionality.
 - **CRUD Operations:** Create, Read, Update, and Delete notes seamlessly.
 - **Access Control:** Notes are completely private. A user can only see and manage their own notes (`@login_required` implemented).
 - **Dynamic UI:** Each note card's background color is fetched from the database, giving it a realistic sticky note feel.
 - **Roman Urdu Comments:** Code is properly documented with Roman Urdu comments as per the special assignment requirements.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Backend:** Python, Django 5.x
 - **Database:** SQLite (Default)
 - **Frontend:** HTML5, CSS3, Django Templates
 
-## 🚀 Setup & Installation Instructions
+## Setup & Installation Instructions
 
 Follow these step-by-step instructions to run this project on your local machine:
 
